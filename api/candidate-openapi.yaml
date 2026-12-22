@@ -14090,6 +14090,8 @@ paths:
           $ref: "#/components/responses/Error"
         "405":
           $ref: "#/components/responses/MethodError"
+        "413":
+          $ref: "#/components/responses/Error"
         "500":
           $ref: "#/components/responses/Error"
         "429":
